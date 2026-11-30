@@ -1,23 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://auditthread.com/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://auditthread.com/legal/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://auditthread.com/legal/privacy/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://auditthread.com/security/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
-  <url>
-    <loc>https://auditthread.com/contact/</loc>
-    <lastmod>2026-10-30</lastmod>
-  </url>
+  <url><loc>https://auditthread.com/about/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/blog/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/contact/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/legal/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/legal/privacy/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/platform/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/security/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/word/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/workflows/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/workflows/investigations-and-capa/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/workflows/new-procedures/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/workflows/periodic-review/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://auditthread.com/workflows/regulatory-change/</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>

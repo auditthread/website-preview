@@ -1,7 +1,6 @@
 // Cookie choice and Google Analytics, loaded only after the visitor accepts.
 //
-// The GA measurement ID comes from <html data-ga-id="...">. The live site sets it;
-// the draft preview doesn't, so the banner works there but nothing is sent to GA.
+// Pages without a GA measurement ID can show the choice without loading analytics.
 // The choice is kept in localStorage. Any element with [data-cookie-settings]
 // (the privacy policy has one) reopens the banner.
 (() => {
@@ -12,10 +11,16 @@
   const read = () => { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
   const save = (v) => { try { localStorage.setItem(KEY, v); } catch (e) { /* private mode: ask again next time */ } };
 
+  let permission = read();
+  window.auditThreadTrack = (event, fields = {}) => {
+    if (permission === 'accepted' && window.auditthreadGA && GA_ID) window.gtag('event', event, fields);
+  };
+
   function loadAnalytics() {
-    if (!GA_ID || window.auditthreadGA) return;
-    window.auditthreadGA = true;
+    if (!GA_ID) return;
     window['ga-disable-' + GA_ID] = false;
+    if (window.auditthreadGA) return;
+    window.auditthreadGA = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag('js', new Date());
@@ -41,6 +46,8 @@
     });
   }
 
+  if (permission === 'accepted') loadAnalytics();
+
   let banner = null;
 
   function hide() {
@@ -51,8 +58,18 @@
   }
 
   function choose(value) {
+    const previous = permission;
+    permission = value;
     save(value);
-    if (value === 'accepted') loadAnalytics(); else stopAnalytics();
+    if (value === 'accepted') {
+      loadAnalytics();
+      const workflow = document.querySelector('.workflow-layout')?.dataset.activeWorkflow;
+      if (previous !== 'accepted' && workflow) {
+        window.auditThreadTrack('workflow_view', { workflow: workflow.slice(1) });
+      }
+    } else {
+      stopAnalytics();
+    }
     hide();
   }
 
@@ -95,9 +112,24 @@
   }
 
   function start() {
-    const choice = read();
-    if (choice === 'accepted') loadAnalytics();
-    else if (choice !== 'declined') show(700);
+    if (permission === 'accepted') loadAnalytics();
+    else if (permission !== 'declined') show(700);
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a');
+      if (!link) return;
+      const workflow = document.querySelector('.workflow-layout')?.dataset.activeWorkflow?.slice(1);
+      if (link.hostname === 'calendar.app.google') {
+        window.auditThreadTrack('booking_click', { page: location.pathname, workflow, partner: Boolean(link.closest('#partners')) });
+      } else if (link.matches('[data-open-output], #source-tab')) {
+        window.auditThreadTrack('source_inspection', { page: location.pathname });
+      }
+    });
+    document.addEventListener('toggle', event => {
+      const detail = event.target;
+      if (detail.open && detail.matches('details.source-passages, details[data-track-source]')) {
+        window.auditThreadTrack('source_inspection', { page: location.pathname, workflow: detail.closest('.case-file')?.id });
+      }
+    }, true);
 
     document.querySelectorAll('[data-cookie-settings]').forEach((el) => {
       el.addEventListener('click', (e) => { e.preventDefault(); show(20); });
