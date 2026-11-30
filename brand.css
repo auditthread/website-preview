@@ -211,3 +211,6 @@
   .nav-group[open] .nav-pop {animation:review-appear .16s ease-out}
   .button,.nav-contact {transition:background-color .18s,color .18s}
 }
+
+/* Keep link labels clear in every interaction state. */
+a:any-link, a:any-link :is(span, strong, em), .link-button { text-decoration-line: none !important; }
