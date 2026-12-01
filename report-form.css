@@ -1,0 +1,124 @@
+.report-outlook {
+  background: #fff;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.report-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  grid-template-areas: "heading cover" "summary cover" "form cover";
+  gap: .85rem clamp(2rem, 6vw, 6rem);
+  padding-block: clamp(2.4rem, 4.5vw, 4rem);
+}
+.report-heading { grid-area: heading; align-self: end; }
+.report-art {
+  grid-area: cover;
+  place-self: center;
+  display: grid;
+  place-items: center;
+  width: min(100%, 32rem);
+  aspect-ratio: 1.68;
+  container-type: inline-size;
+}
+.report-print {
+  position: relative;
+  width: 84%;
+  aspect-ratio: 1.72;
+}
+.report-jacket, .report-leaf {
+  position: absolute;
+  box-sizing: border-box;
+  outline: 1px solid #d4dfe2;
+  box-shadow: 0 1px 0 #84978b, 1px 3px 0 #e2e6dd, 1px 4px 0 #9eada1,
+    0 13px 15px -6px #2b493b42;
+}
+.report-jacket {
+  display: block;
+  top: 2%;
+  left: 4%;
+  width: 42%;
+  height: auto;
+  transform: rotate(-8deg);
+}
+.report-leaf {
+  display: flex;
+  flex-direction: column;
+  right: 3%;
+  top: 0;
+  width: 52%;
+  height: 100%;
+  padding: 2.15cqw 2.3cqw 1.5cqw;
+  transform: rotate(4deg);
+  background: #fffefa;
+  color: #193e40;
+}
+.leaf-imprint { padding-bottom: .85cqw; border-bottom: 1px solid #c7d6ce; font: 600 1.6cqw/1.1 var(--font); }
+.leaf-topic { margin: auto 0 .65cqw; color: #416357; font: 500 1.6cqw/1.15 var(--font); }
+.leaf-title { max-width: 13ch; font: 500 3.45cqw/1.03 var(--font); letter-spacing: -.045em; }
+.leaf-chart { display: grid; gap: 1.05cqw; margin: 1.7cqw 0 auto; }
+.leaf-row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: .35cqw; font: 400 1.7cqw/1.2 var(--font); }
+.leaf-row b { font-weight: 600; }
+.leaf-row i { grid-column: 1/-1; height: .85cqw; background: #aec6b9; }
+.leaf-row:last-child i { width: 44.444%; background: #285e55; }
+.leaf-folio { display: flex; justify-content: space-between; padding-top: .7cqw; border-top: 1px solid #c7d6ce; font: 500 1.35cqw/1.15 var(--font); }
+.report-edition {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  margin: 0 0 .8rem;
+  color: #31594f;
+  font: 500 .875rem/1.4 var(--font);
+  letter-spacing: .035em;
+}
+.report-edition::before { content: ""; width: 1.6rem; border-top: 2px solid #477c6c; }
+.report-heading h2 {
+  margin: 0;
+  color: var(--deep-teal);
+  font: 500 clamp(2.25rem, 3.65vw, 3.75rem)/1.01 var(--font);
+  letter-spacing: -.06em;
+}
+.report-summary {
+  grid-area: summary;
+  max-width: 48ch;
+  margin: 0;
+  color: #3c555d;
+  font-size: clamp(1rem, 1.27vw, 1.16rem);
+  line-height: 1.55;
+}
+.report-form { container-type: inline-size; grid-area: form; margin-top: .55rem; width: 100%; max-width: 29.5rem; }
+.report-form label { display: block; margin: 0 0 .45rem; font: 600 .9375rem/1.4 var(--font); }
+.report-fields { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; }
+.report-fields input, .report-fields .button { min-height: 3rem; font: 500 1rem/1.25 var(--font); }
+.report-fields input {
+  width: 100%;
+  min-width: 0;
+  padding: .7rem .9rem;
+  border: 1px solid #859b92;
+  border-radius: 5px;
+  background: white;
+  color: var(--ink);
+  font-weight: 400;
+}
+.report-fields input::placeholder { color: #64766d; }
+.report-fields .button { padding: .65rem 1.15rem; cursor: pointer; }
+.report-outlook :is(input, button):focus-visible { outline: 2px solid #316958; outline-offset: 3px; }
+.report-fields button:disabled { opacity: .7; }
+.report-note, .report-feedback { font-size: .875rem; line-height: 1.5; }
+.report-note { display: flex; flex-wrap: wrap; gap: .2rem .85rem; margin: .65rem 0 0; color: var(--muted); }
+.report-note a, .report-feedback a { text-decoration: underline; text-underline-offset: 3px; }
+.report-feedback:not(:empty) { margin-top: .75rem; }
+
+@media (max-width: 45rem) {
+  .report-spread {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "summary" "cover" "form";
+    gap: 1rem;
+  }
+  .report-heading { align-self: center; }
+  .report-art { width: min(100%, 23rem); }
+  .report-summary, .report-form { max-width: 100%; }
+  .report-form { margin-top: .25rem; }
+}
+@container (max-width: 24rem) {
+  .report-fields { grid-template-columns: minmax(0, 1fr); }
+}

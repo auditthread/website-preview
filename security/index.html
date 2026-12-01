@@ -4,109 +4,144 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'none'; script-src 'self' https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'none'; base-uri 'none'">
-  <title>Trust and Security · AuditThread</title>
-  <meta name="description" content="How AuditThread looks after your documents.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; script-src 'self' https://*.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; form-action 'none'; base-uri 'none'">
+  <title>Using AI in GMP work · AuditThread</title>
+  <meta name="description" content="See how AuditThread links GMP findings to source records, where your team makes the decision, and which EU and US guidance informs the review.">
   <link rel="canonical" href="https://auditthread.com/security/">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AuditThread">
   <meta property="og:url" content="https://auditthread.com/security/">
-  <meta property="og:title" content="Trust and Security · AuditThread">
-  <meta property="og:description" content="How AuditThread looks after your documents.">
-  <meta property="og:image" content="https://auditthread.com/og-image.png">
+  <meta property="og:title" content="Using AI in GMP work · AuditThread">
+  <meta property="og:description" content="See how AuditThread links GMP findings to source records, where your team makes the decision, and which EU and US guidance informs the review.">
+  <meta property="og:image" content="https://auditthread.com/images/share-feedback.png?v=cd288eb345">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="AuditThread: The AI operating layer for pharma and biotech.">
+  <meta property="og:image:alt" content="AuditThread. The AI workspace for life sciences.">
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Trust and Security · AuditThread">
-  <meta name="twitter:description" content="How AuditThread looks after your documents.">
-  <meta name="twitter:image" content="https://auditthread.com/og-image.png">
+  <meta name="twitter:title" content="Using AI in GMP work · AuditThread">
+  <meta name="twitter:description" content="See how AuditThread links GMP findings to source records, where your team makes the decision, and which EU and US guidance informs the review.">
+  <meta name="twitter:image" content="https://auditthread.com/images/share-feedback.png?v=cd288eb345">
 
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <meta name="theme-color" content="#193c32">
+  <link rel="icon" href="/favicon.svg?v=382a84ec07" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4a3b9b18f5">
+  <meta name="theme-color" content="#ffffff">
 
   <!-- Google Analytics (GA4) loads from consent.js only after a visitor accepts cookies; the ID is on <html data-ga-id>. -->
   <!-- ?v= is the file hash: Cloudflare lets browsers keep CSS and JS for 4 hours, so new HTML must point at new URLs. -->
-  <link rel="stylesheet" href="/styles.css?v=58b2680ff3">
-  <script src="/consent.js?v=7770621a95" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=f6f45d5898">
+  <script src="/consent.js?v=0c429dd618" defer></script>
+  <link rel="stylesheet" href="/home.css?v=d4f59726df">
+  <script src="/home.js?v=c14f022204" defer></script>
+  <link rel="stylesheet" href="/site.css?v=19558242d9">
+  <link rel="stylesheet" href="/brand.css?v=37221a5eae">
+  <link rel="stylesheet" href="/security/security.css?v=ca6f55e45d">
 </head>
-<body class="subpage">
+<body class="home-page editorial-page qc-page">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <a class="wordmark" href="/" aria-label="AuditThread home">
-      <svg width="30" height="24" viewBox="0 0 32 26" fill="none" aria-hidden="true">
-        <path d="M4 20c5 0 5-14 12-14s7 14 12 14" stroke="currentColor" stroke-width="2.6"/>
-        <circle cx="4" cy="20" r="3.2" fill="currentColor"/>
-        <circle cx="16" cy="6" r="3.2" fill="currentColor"/>
-        <circle cx="28" cy="20" r="3.2" fill="currentColor"/>
-      </svg>
-      <span>AuditThread</span>
-    </a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="/#what-we-do">What we do</a>
-      <a href="/#approach">How it works</a>
-      <a href="/#team">Team</a>
-    </nav>
+    <a class="wordmark" href="/" aria-label="AuditThread home"><img class="brand-mark" src="/favicon.svg?v=382a84ec07" width="32" height="32" alt=""><span>AuditThread</span></a>
+    <nav class="site-nav" aria-label="Main navigation"><details class="nav-group" name="header-group"><summary>Products</summary><div class="nav-pop"><a href="/platform/">Platform<small>Trace changes across records and sites.</small></a><a href="/word/">For Word<small>Review proposed edits in your document.</small></a></div></details><details class="nav-group workflow-nav" name="header-group"><summary>Workflows</summary><div class="nav-pop"><a href="/workflows/" class="workflow-overview">Overview</a><a href="/workflows/regulatory-change/">Regulatory change</a><a href="/workflows/investigations-and-capa/">Investigations and CAPA</a><a href="/workflows/new-procedures/">New procedures</a><a href="/workflows/periodic-review/">Periodic review</a></div></details><a href="/security/" aria-current="page">AI in GMP</a><details class="nav-group" name="header-group"><summary>Company</summary><div class="nav-pop"><a href="/about/">About the team</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></div></details></nav>
+    <details class="home-menu"><summary>Menu</summary><nav aria-label="Mobile navigation"><a href="/platform/">Platform</a><a href="/word/">For Word</a><button type="button" class="mobile-workflows-toggle" aria-expanded="false" aria-controls="mobile-workflow-links" hidden>Workflows</button><div class="mobile-workflow-links" id="mobile-workflow-links"><a href="/workflows/" class="workflow-overview">Overview</a><a href="/workflows/regulatory-change/">Regulatory change</a><a href="/workflows/investigations-and-capa/">Investigations and CAPA</a><a href="/workflows/new-procedures/">New procedures</a><a href="/workflows/periodic-review/">Periodic review</a></div><a href="/security/" aria-current="page">AI in GMP</a><a href="/about/">About the team</a><a href="/blog/">Blog</a><a href="/contact/">Contact</a></nav></details>
     <a class="nav-contact" href="https://calendar.app.google/1zUNWwXmNqKaqTUM9" rel="noreferrer">Book a demo</a>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="page-hero panel" aria-labelledby="page-title">
-      <svg class="threads threads-page" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
-        <path class="thread thread-a" d="M-40 700 C 200 600, 420 820, 720 700 S 1180 560, 1480 640"/>
-        <path class="thread-dots dots-a" d="M-40 700 C 200 600, 420 820, 720 700 S 1180 560, 1480 640"/>
-        <path class="thread thread-b" d="M-40 760 C 260 690, 470 880, 760 770 S 1220 650, 1480 730"/>
-        <path class="thread-dots dots-b" d="M-40 760 C 260 690, 470 880, 760 770 S 1220 650, 1480 730"/>
-        <path class="thread thread-c" d="M-40 620 C 180 540, 460 740, 700 640 S 1140 480, 1480 540"/>
-        <path class="thread-dots dots-c" d="M-40 620 C 180 540, 460 740, 700 640 S 1140 480, 1480 540"/>
-        <path class="thread thread-d" d="M-40 830 C 300 800, 540 900, 820 840 S 1260 760, 1480 820"/>
-        <path class="thread-dots dots-d" d="M-40 830 C 300 800, 540 900, 820 840 S 1260 760, 1480 820"/>
-        <path class="thread thread-e" d="M-40 520 C 240 480, 420 620, 680 580 S 1100 420, 1480 450"/>
-        <path class="thread-dots dots-e" d="M-40 520 C 240 480, 420 620, 680 580 S 1100 420, 1480 450"/>
-        <path class="thread thread-f" d="M 960 -40 C 1060 120, 1260 190, 1480 100"/>
-        <path class="thread-dots dots-f" d="M 960 -40 C 1060 120, 1260 190, 1480 100"/>
-      </svg>
-      <div class="shell page-hero-inner">
-        <p class="eyebrow">AuditThread</p>
-        <h1 id="page-title">Trust and Security</h1>
-        <p class="page-updated">Last updated: 30 October 2026</p>
+    <section class="gmp-hero" aria-labelledby="quality-title">
+      <div class="shell gmp-intro">
+        <div>
+          <h1 id="quality-title">Where AI fits in your quality system</h1>
+          <p>AuditThread’s AI workspace traces a change across specifications, protocols and batch records. Your specialists see the affected passages and decide what needs to happen on site. Formal approval stays in your quality system.</p>
+        </div>
+        <figure class="gmp-decision-map" aria-label="How evidence reaches a GMP decision">
+          <ul class="gmp-inputs" aria-label="Inputs to specialist review" role="list">
+            <li><strong>Source records</strong><small>Passages and revisions</small></li>
+            <li><strong>AI assessment</strong><small>Finding and proposed action</small></li>
+          </ul>
+          <div class="gmp-review">
+            <span>Specialist review</span>
+            <strong>Does the evidence support a change?</strong>
+          </div>
+          <ul class="gmp-outcomes" aria-label="Available next steps" role="list">
+            <li>Close the finding</li>
+            <li>Request evidence</li>
+            <li>Route a change for approval</li>
+          </ul>
+        </figure>
       </div>
     </section>
 
-    <section class="page-body">
+    <section class="gmp-roles" id="controls" aria-labelledby="controls-title">
       <div class="shell">
-        <p class="lead centred-lead">Your SOPs are sensitive. Here's how we look after them.</p>
-        <div class="trust-grid">
-          <article class="trust-card reveal"><h2>You choose where documents go</h2><p>Before a pilot, we agree in writing where your documents are stored and processed, which AI providers see them, who has access and how long we keep them. We can also look at running AuditThread in your own cloud.</p></article>
-          <article class="trust-card reveal"><h2>AI providers keep no copies</h2><p>Your documents only go to AI providers that keep no copy, unless you agree to something else in writing. AI providers never train models on your documents.</p></article>
-          <article class="trust-card reveal"><h2>A person decides every change</h2><p>AuditThread suggests. Your reviewer accepts, edits or rejects each finding, and every decision records who made it and when.</p></article>
-          <article class="trust-card reveal"><h2>Nothing is overwritten</h2><p>Every decision, edit and new version is saved as a new record. The full history of a review is always there to check.</p></article>
-          <article class="trust-card reveal"><h2>The same model, every time</h2><p>Each review runs on a fixed, named model version. A new model means a new reviewer version, tested again before anyone uses it.</p></article>
-          <article class="trust-card reveal"><h2>Your system stays the record</h2><p>AuditThread doesn't edit your quality system. You get Word files with tracked changes and decide what goes back in. Only named users can see a review.</p></article>
-        </div>
-        <div class="page-note">
-          <h2>Data protection</h2>
-          <p>We act as your data processor under a data processing agreement, and give you what you need for your data protection impact assessment.</p>
-          <p>Questions, or found a security issue? Email <a href="mailto:oleg@auditthread.com">oleg@auditthread.com</a>.</p>
-        </div>
+        <h2 class="gmp-heading" id="controls-title">What happens when you open a finding?</h2>
+        <dl class="role-line" id="decision-record">
+          <div><dt>Check the two passages</dt><dd>You see the requirement beside the text AuditThread flagged. Check the revision and whether it applies at your site. If a source is missing, you can see what you still need before deciding.</dd></div>
+          <div><dt>Decide what to do</dt><dd>If the finding holds up, you can take the proposed wording into Word. If another record already covers the requirement, you can reject the finding. The review history shows who made the decision and when.</dd></div>
+          <div><dt>Put the decision into effect</dt><dd>Accepting an edit updates the draft. The document owner sends the revision through your existing approval process. If the issue also needs action on site, the owner raises it through change control.</dd></div>
+        </dl>
       </div>
     </section>
 
-  </main>
+    <section class="gmp-evaluation" id="ongoing-oversight" aria-labelledby="evaluation-title">
+      <div class="shell evaluation-columns">
+        <div>
+          <h2 class="gmp-heading" id="evaluation-title">How can you tell whether the AI is reliable enough?</h2>
+          <p class="section-lead">Take a review your team has already completed. Give AuditThread the records your reviewers had at the time, then compare its findings with theirs.</p>
+        </div>
+        <dl class="assessment-rows">
+          <div><dt>Look at what it missed</dt><dd>Did it pick up the issues that mattered to your reviewers? A missed reference and a missed requirement can have very different consequences. Judge each against the work your team would have done next.</dd></div>
+          <div><dt>Check what it got wrong</dt><dd>Open the source behind a finding your team disagrees with. Does the passage support the claim? Was that revision in force? Include incomplete records so you can see whether a reviewer would spot an unsupported conclusion.</dd></div>
+          <div><dt>Use those results to set the limits</dt><dd>QA decides which tasks the workflow can support, who can review the output and what needs further testing. Each reviewer version identifies its model. We test new versions before release so your team can assess what to recheck for its own use.</dd></div>
+        </dl>
+      </div>
+    </section>
 
-  <footer class="shell site-footer">
-    <span>© 2026 AuditThread. All rights reserved.</span>
-    <nav class="footer-links" aria-label="Footer">
-      <a href="/legal/">Legal</a>
-      <a href="/legal/privacy/">Privacy policy</a>
-      <a href="/security/">Trust and Security</a>
-      <a href="/contact/">Contact us</a>
-    </nav>
-  </footer>
+    <section class="gmp-questions" id="quality-questions" aria-labelledby="questions-title">
+      <div class="shell questions-columns">
+        <h2 class="gmp-heading" id="questions-title">Before you share records</h2>
+        <dl class="assessment-rows">
+          <div><dt>Who can see our documents?</dt><dd>Before you share files, we agree in writing who can see them, which providers process them, where that happens and how long they are kept. AuditThread and its AI providers do not train models on your documents.</dd></div>
+          <div><dt>Where do we keep the approved record?</dt><dd>Your approved documents and signatures stay in your quality, document or validation system. If you also rely on an AuditThread finding to justify a decision, QA identifies how that evidence will be retained and retrieved.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="gmp-references" id="regulatory-references" aria-labelledby="guidance-title">
+      <div class="shell">
+        <div class="reference-heading">
+          <h2 class="gmp-heading" id="guidance-title">What the guidance means for your team</h2>
+          <p>Reviewed <time datetime="2026-11-27">27 November 2026</time></p>
+        </div>
+        <div class="reference-list">
+          <details class="ref-entry">
+            <summary><span class="ref-status">Current framework</span><span>Which electronic records does your site rely on?</span></summary>
+            <div class="ref-body"><p>Start with what your team will keep and use to make a GMP decision. EU GMP Chapter 4 addresses documentation and Annex 11 covers computerised systems used in GMP activities. In the US, the underlying FDA record requirement and your actual use of the electronic record determine whether Part 11 applies. Consider the evidence behind the decision as well as the final signature.</p><div class="source-links"><a href="https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en">EU GMP Volume 4</a><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application">FDA on Part 11 scope</a><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers">FDA data integrity guidance</a><a href="https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity">MHRA guidance</a><a href="https://picscheme.org/docview/4234">PIC/S PI 041-1</a></div></div>
+          </details>
+          <details class="ref-entry">
+            <summary><span class="ref-status">EU draft</span><span>Could this use of AI be critical?</span></summary>
+            <div class="ref-body"><p>Ask what would happen if the output were wrong. The EU’s draft Annex 22 advises against generative AI in uses that directly affect patient safety, product quality or data integrity. For non-critical uses, it calls for trained, qualified people to check the output. Having a reviewer is one part of your risk assessment. EMA’s October 2026 workshop explored controls for broader uses, and Annex 22 remains a draft.</p><div class="source-links"><a href="https://health.ec.europa.eu/consultations/stakeholders-consultation-eudralex-volume-4-good-manufacturing-practice-guidelines-chapter-4-annex_en">Commission consultation and draft texts</a><a href="https://www.ema.europa.eu/en/documents/report/report-multistakeholder-workshop-expert-contributions-artificial-intelligence-guidance-development-annex-22_en.pdf">EMA workshop report</a></div></div>
+          </details>
+          <details class="ref-entry">
+            <summary><span class="ref-status">US draft</span><span>Will FDA rely on the AI-generated evidence?</span></summary>
+            <div class="ref-body"><p>FDA’s January 2025 draft addresses AI used to produce information for a regulatory decision about a drug or biologic. If you intend to submit that information, identify the question it answers, how much your conclusion depends on the model and the consequences of an error. Those choices shape the evidence you need to establish credibility.</p><div class="source-links"><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological">FDA draft guidance</a></div></div>
+          </details>
+          <details class="ref-entry">
+            <summary><span class="ref-status">Principles &amp; guidance</span><span>When should you reassess a workflow?</span></summary>
+            <div class="ref-body"><p>A new model, a different set of source documents or a new use can change the reliability of the result. The FDA–EMA principles cover intended use, performance and monitoring across the drug lifecycle. ISPE’s GAMP Guide gives quality teams a way to plan assessment and oversight for AI-enabled GxP systems.</p><div class="source-links"><a href="https://www.fda.gov/about-fda/artificial-intelligence-drug-development/guiding-principles-good-ai-practice-drug-development">FDA–EMA principles</a><a href="https://ispe.org/publications/guidance-documents/gamp-guide-artificial-intelligence">ISPE GAMP Guide</a></div></div>
+          </details>
+          <details class="ref-entry">
+            <summary><span class="ref-status">FDA warning letter</span><span>Who checks AI-drafted documents before use?</span></summary>
+            <div class="ref-body"><p>Your quality unit needs to be able to show that it reviewed the documents your site uses. In April 2026 FDA cited Purolea Cosmetics Lab for inadequate review of AI-generated specifications, procedures and master records. A reviewer needs to check accuracy and whether the document meets the applicable GMP requirements.</p><div class="source-links"><a href="https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/purolea-cosmetics-lab-722591-04022026">Read the FDA warning letter</a></div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="gmp-close" aria-labelledby="demo-title">
+      <div class="shell"><div><h2 id="demo-title">See how your team would use AuditThread</h2><p>Walk through a review with us, from the original requirement to the action your team takes.</p></div><a class="button button-forest" href="https://calendar.app.google/1zUNWwXmNqKaqTUM9" rel="noreferrer">Book a demo</a></div>
+    </section>
+  </main>
+  <footer class="shell site-footer"><span>© 2026 AuditThread. All rights reserved.</span><nav class="footer-links" aria-label="Footer"><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/security/" aria-current="page">AI in GMP</a><a href="/contact/">Contact</a><a href="/legal/">Legal</a><a href="/legal/privacy/">Privacy</a></nav></footer>
 </body>
 </html>

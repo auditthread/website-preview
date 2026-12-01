@@ -1,0 +1,122 @@
+/* The company page uses the same type and palette as the product pages. */
+.about-opening .shell {
+  padding-block: clamp(3.25rem, 6.3vw, 6.5rem);
+}
+.about-label {
+  margin: 0 0 1.15rem;
+  font: 500 1rem/1.4 var(--font);
+  color: #a9dfd1;
+}
+.about-opening h1 {
+  max-width: 24ch;
+  margin: 0;
+  color: white;
+  font: 500 clamp(2.6rem, 5vw, 5.2rem)/1.05 var(--font);
+  letter-spacing: -.052em;
+  text-wrap: balance;
+}
+.about-deck {
+  max-width: 60ch;
+  margin: 1.4rem 0 0;
+  color: #e0eceb;
+  font: 400 clamp(1.05rem, 1.4vw, 1.25rem)/1.55 var(--font);
+}
+.about-opportunity {
+  display: grid;
+  grid-template-columns: minmax(0, .7fr) minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 5.75rem);
+  align-items: start;
+  padding-block: clamp(3rem, 5.6vw, 5.6rem);
+}
+.about-stat {max-width: 25rem; margin: 0;}
+.about-stat-value {
+  display: block;
+  margin: 0;
+  color: var(--forest);
+  font: 500 clamp(5.3rem, 9vw, 9.5rem)/.9 var(--font);
+  letter-spacing: -.075em;
+}
+.about-week {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: .32rem;
+  max-width: 19rem;
+  margin-block: .9rem;
+}
+.about-week span {display: block; height: .5rem; background: var(--line);}
+.about-week span:first-child {background: var(--forest);}
+.about-week span:nth-child(2) {background: linear-gradient(to right, var(--forest) 50%, var(--line) 50%);}
+.about-stat figcaption {
+  max-width: 34ch;
+  margin-top: .9rem;
+  font-size: clamp(1.04rem, 1.24vw, 1.17rem);
+  line-height: 1.5;
+  color: var(--muted);
+}
+.about-stat figcaption p {margin: 0; line-height: inherit;}
+.about-stat figcaption p:first-child {color: var(--ink); font-weight: 500;}
+.about-opportunity h2,.about-leadership h2,.about-contact h2 {
+  margin: 0;
+  font: 500 clamp(2rem, 3.1vw, 3.25rem)/1.08 var(--font);
+  letter-spacing: -.045em;
+}
+.about-opportunity h2 {max-width: 23ch;}
+@media (min-width: 761px) {
+  .opportunity-copy {border-left: 1px solid var(--line); padding-left: clamp(2rem, 4.3vw, 4rem);}
+}
+.opportunity-copy p {
+  max-width: 52ch;
+  margin: .95rem 0 0;
+  color: var(--ink);
+  font: 400 clamp(1.06rem, 1.29vw, 1.2rem)/1.5 var(--font);
+}
+.about-leadership {padding-block: clamp(3rem, 5vw, 5rem); background: var(--ivory);}
+.about-profiles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.2rem, 3vw, 3rem);
+  margin-top: clamp(1.5rem, 2.6vw, 2.6rem);
+}
+.about-profiles article {display: flex; flex-direction: column;}
+.about-profile-link {align-self: flex-start; margin-top: auto; padding-block: .6rem .35rem;}
+.about-profiles img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  height: auto;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: grayscale(1);
+}
+.about-profiles article header {margin-top: .95rem;}
+.about-profiles h3 {margin: 0; font: 500 clamp(1.3rem, 2vw, 1.65rem)/1.15 var(--font); letter-spacing: -.035em;}
+.about-role {margin: .2rem 0 0; font-size: 1rem; color: var(--forest);}
+.about-profile-note {max-width: 38ch; margin: .7rem 0 0; font-size: 1rem; line-height: 1.5; color: var(--muted);}
+.about-contact {background: var(--sage);}
+.about-contact .shell {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-block: clamp(2rem, 3.8vw, 3.6rem);
+}
+.about-contact h2 {font-size: clamp(1.65rem, 2.15vw, 2.3rem);}
+@media (max-width: 760px) {
+  .about-opening .shell {padding-block: 2.85rem;}
+  .about-label {margin-bottom: .85rem;}
+  .about-opportunity {grid-template-columns: 1fr; gap: 1.65rem; padding-block: 2.6rem;}
+  .opportunity-copy {padding-top: 1.45rem; border-top: 1px solid var(--line);}
+  .about-profiles {grid-template-columns: 1fr; gap: 1.3rem;}
+  .about-profiles article {
+    display: grid;
+    grid-template-columns: clamp(6.5rem, 23vw, 8rem) 1fr;
+    grid-template-rows: auto auto auto;
+    column-gap: 1.1rem;
+    align-content: start;
+  }
+  .about-profiles article + article {border-top: 1px solid var(--line); padding-top: 1.3rem;}
+  .about-profiles img {grid-row: span 3; aspect-ratio: 1;}
+  .about-profiles article header {margin: 0;}
+  .about-profile-note {margin-top: .4rem;}
+}

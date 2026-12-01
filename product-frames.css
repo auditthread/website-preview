@@ -1,0 +1,19 @@
+.product-frame-section { padding-block: clamp(2rem,5vw,5rem); }
+.product-frame-section figure { display:grid; grid-template-columns:minmax(0,2.25fr) minmax(13rem,1fr); gap:clamp(1.5rem,4vw,4rem); align-items:center; margin:0; }
+.product-frame-section img { display:block; width:100%; height:auto; border:1px solid #d9e1e0; }
+.product-frame-section a { display:block; cursor:zoom-in; }
+.product-frame-section figcaption strong { display:block; font-size:clamp(1.25rem,2vw,1.75rem); line-height:1.2; }
+.product-frame-section figcaption p { margin:0.7rem 0; }
+.product-frame-section figcaption small { color:#4f6569; }
+.product-frame-section .portrait-frame { max-width:27rem; margin-inline:auto; }
+@media(max-width:700px){.product-frame-section figure {grid-template-columns:minmax(0,1fr);gap:1rem;} }
+
+.platform-sequence {padding-block:clamp(2rem,5vw,5rem);}
+.platform-sequence h2 {font-size:clamp(2rem,4vw,3.4rem);line-height:1.07;max-width:20ch;margin:0;}
+.platform-sequence .sequence-intro {max-width:58ch;margin:1rem 0 2rem;}
+.platform-sequence figure {display:grid;grid-template-columns:minmax(14rem,1fr) minmax(0,2fr);align-items:center;gap:clamp(1.5rem,4vw,4rem);margin:0;padding-block:clamp(1.5rem,4vw,3.5rem);border-top:1px solid #d9e1e0;}
+.platform-sequence h3 {font-size:clamp(1.3rem,2.2vw,1.85rem);margin:0 0 .6rem;line-height:1.16;}
+.platform-sequence figcaption p {margin:0;}
+.platform-sequence img {width:100%;height:auto;display:block;border:1px solid #d9e1e0;}
+.platform-sequence a {display:block;cursor:zoom-in;}
+@media(max-width:700px){.platform-sequence figure {grid-template-columns:1fr;gap:1rem;}}

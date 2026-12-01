@@ -1,0 +1,17 @@
+.contact-layout { max-width: 62rem; margin-inline: auto; display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(13rem, 1fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.contact-layout h2 { margin: 0 0 .65rem; font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.035em; }
+.contact-layout p { margin: 0 0 1.3rem; }
+.enquiry-form { display: grid; gap: 1.05rem; }
+.enquiry-form label { display: grid; gap: .4rem; color: var(--ink); font-weight: 500; }
+.enquiry-form :is(input,textarea) { box-sizing: border-box; width:100%; min-width: 0; padding: .7rem .85rem; border: 1px solid #8da49e; border-radius: 5px; background: white; color: #173a40; font: 400 1rem/1.45 var(--font); }
+.enquiry-form textarea { resize: vertical; min-height: 8rem; }
+.enquiry-form :is(input,textarea):focus { outline: 2px solid #216258; outline-offset: 2px; }
+.enquiry-form .enquiry-trap { display: none; }
+.enquiry-form .button { justify-self: start; cursor: pointer; }
+.enquiry-form .button:disabled { opacity: .7; cursor: wait; }
+.contact-status { color: #234943; margin-block: 0; }
+.contact-status:empty { display: none; }
+.contact-aside { padding-left: 2rem; border-left: 1px solid #c5d5cf; }
+.contact-aside h2 { font-size: 1.35rem; }
+.contact-layout .contact-privacy { margin: 0; font-size: .9rem; }
+@media(max-width:680px) { .contact-layout { grid-template-columns: 1fr; } .contact-aside { border-left: 0; border-top: 1px solid #c5d5cf; padding: 1.5rem 0 0; } }

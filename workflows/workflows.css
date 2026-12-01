@@ -1,0 +1,141 @@
+.workflow-page {--workflow-turquoise:#a9dfd1}
+.workflow-page main {background:var(--paper);color:var(--ink)}
+.project-atlas {padding:clamp(2.2rem,4.4vw,4.8rem) 0 clamp(2.5rem,4.8vw,5rem);border-top:1px solid var(--line)}
+.atlas-mast {display:grid;grid-template-columns:1.18fr .82fr;align-items:end;gap:2rem;margin-bottom:clamp(1.5rem,3vw,2.8rem)}
+.atlas-mast p {max-width:41ch;justify-self:end;font-size:clamp(1rem,1.25vw,1.18rem);line-height:1.52;color:var(--muted);margin:0}
+.project-tabs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-bottom:0;background:var(--paper)}
+.project-tabs a {display:grid;place-items:center;min-height:3.55rem;text-align:center;color:var(--deep-teal);font-weight:550;padding:.7rem .45rem;line-height:1.3;text-decoration:none}
+.project-tabs a+a {border-left:1px solid var(--line)}
+.project-tabs a[aria-selected="true"] {background:var(--deep-teal);color:white}
+.project-tabs a:hover:not([aria-selected=true]) {background:var(--sage)}
+.project-tabs a:focus-visible {outline:3px solid var(--deep-teal);outline-offset:-4px}
+.project-tabs a[aria-selected=true]:focus-visible {outline-color:var(--workflow-turquoise)}
+.project-scene {display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);border:1px solid var(--line)}
+.project-scene[hidden] {display:none}
+.scene-title {display:flex;flex-direction:column;justify-content:center;background:var(--deep-teal);color:white;padding:clamp(1.4rem,2.8vw,3.25rem)}
+.scene-title h3 {font:500 clamp(2rem,3.1vw,3.2rem)/1.07 var(--font);letter-spacing:-.05em;max-width:20ch;text-wrap:balance;color:white}
+.scene-title p {margin:.8rem 0 0;font-size:1.05rem;line-height:1.55;color:var(--sage);max-width:43ch}
+.evidence-desk {display:grid;align-items:center;padding:clamp(1.5rem,3vw,3.4rem);background-color:var(--sage);background-image:linear-gradient(#193e4a12 1px,transparent 1px),linear-gradient(90deg,#193e4a12 1px,transparent 1px);background-size:24px 24px}
+.evidence-sheet {position:relative;margin:0;padding:clamp(1.25rem,2.1vw,2.3rem);background:var(--white);border:1px solid var(--line);border-top:4px solid var(--editorial-teal);box-shadow:3px 4px 0 var(--paper),4px 5px 0 #afc2cd,0 9px 18px #153f4829}
+.evidence-sheet figcaption {padding:0 0 .85rem;border-bottom:1px solid var(--line)}
+.evidence-sheet figcaption span,.project-outcome span {font-size:.83rem;color:var(--muted);letter-spacing:.065em;text-transform:uppercase;font-weight:550}
+.evidence-sheet h3 {font:550 clamp(1.25rem,1.9vw,1.95rem)/1.13 var(--font);letter-spacing:-.035em;margin-top:.35rem}
+.evidence-sheet dl {margin:0}
+.extracts div,.register div {padding:.7rem 0;border-bottom:1px solid var(--line)}
+.evidence-sheet dt,.evidence-sheet th {font-size:.9rem;font-weight:550;color:var(--muted)}
+.evidence-sheet dd {margin:.2rem 0 0;font-size:clamp(1rem,1.2vw,1.14rem);line-height:1.4}
+.evidence-sheet mark {color:var(--deep-teal);background:var(--workflow-turquoise);padding:0 .12em;box-decoration-break:clone}
+.register div {display:grid;grid-template-columns:.9fr 1.1fr;gap:.6rem;align-items:baseline}
+.evidence-sheet table {border-collapse:collapse;width:100%;text-align:left;line-height:1.45}
+.evidence-sheet th,.evidence-sheet td {border-bottom:1px solid var(--line);padding:.65rem .3rem .65rem 0;vertical-align:top}
+.evidence-sheet tbody th {font-size:1rem;font-weight:500;color:var(--ink)}
+.finding {font-size:1rem;line-height:1.45;margin:1rem 0 0;color:var(--deep-teal)}
+.finding strong {font-weight:600;margin-right:.6rem}
+.project-outcome {grid-column:1/-1;display:grid;grid-template-columns:minmax(10rem,.65fr) minmax(0,2fr);align-items:center;gap:clamp(1rem,2.7vw,3rem);background:var(--sage);padding:1.2rem clamp(1rem,2.5vw,2.4rem);border-top:1px solid var(--line)}
+.project-outcome strong {display:block;font-size:1.15rem;line-height:1.3}
+.project-outcome p {font-size:1.04rem;line-height:1.5;color:var(--muted);margin:0}
+.atlas-mast h2,.atlas-close h2 {font:500 clamp(2rem,3.25vw,3.5rem)/1.08 var(--font);letter-spacing:-.05em}
+
+.workflow-opening .shell {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(2rem,7vw,7rem);
+  padding-block:clamp(2.25rem,4vw,4rem);
+}
+.workflow-opening h1 {
+  margin:0;
+  max-width:17ch;
+  font:500 clamp(2.4rem,4.2vw,4.25rem)/1.05 var(--font);
+  letter-spacing:-.05em;
+  color:inherit;
+  text-wrap:balance;
+}
+.workflow-opening p {
+  color:#e0eceb;
+  margin:0;
+  max-width:44ch;
+  font-size:clamp(1rem,1.2vw,1.15rem);
+  line-height:1.5;
+}
+@media(max-width:760px) {
+  .workflow-opening .shell {grid-template-columns:1fr;gap:1.2rem;padding-block:1.8rem}
+}
+
+.workflow-directory {
+  padding-block:clamp(2.1rem,3.8vw,4rem);
+  background:var(--white);
+}
+.workflow-directory h2 {
+  margin:0 0 clamp(1.15rem,2.2vw,2rem);
+  font:500 clamp(2rem,3.25vw,3.5rem)/1.08 var(--font);
+  letter-spacing:-.05em;
+}
+.workflow-links {
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(1.6rem,4vw,4rem);
+}
+.workflow-links li {
+  display:flex;
+  border-top:1px solid var(--line);
+}
+.workflow-links li:nth-last-child(-n+2) {border-bottom:1px solid var(--line)}
+.workflow-links a {
+  flex:1;
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-content:center;
+  gap:.3rem 1rem;
+  padding:clamp(.95rem,1.55vw,1.45rem) .65rem;
+  text-decoration:none;
+  color:var(--deep-teal);
+}
+.workflow-links strong {
+  font:550 clamp(1.2rem,1.65vw,1.65rem)/1.2 var(--font);
+  letter-spacing:-.025em;
+}
+.workflow-links strong + span {grid-column:1;font-size:1rem;line-height:1.45;color:var(--muted)}
+.workflow-links .workflow-arrow {
+  grid-area:1/2/3/3;
+  align-self:center;
+  font-size:1.4rem;
+  line-height:1;
+}
+.workflow-links a:hover, .workflow-links a:focus-visible {background:var(--sage)}
+.workflow-links a:focus-visible {outline:2px solid var(--editorial-teal);outline-offset:-2px}
+@media(max-width:680px) {
+  .workflow-links {grid-template-columns:1fr}
+  .workflow-links li:nth-last-child(2) {border-bottom:0}
+}
+
+.atlas-close {background:var(--sage);border-top:1px solid var(--line)}
+.atlas-close .shell {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  gap:clamp(1.25rem,4vw,4rem);padding-block:clamp(2rem,4vw,4rem);
+}
+.atlas-close p {max-width:65ch;margin:.85rem 0 0;color:var(--muted);font:400 1.0625rem/1.55 var(--font)}
+.atlas-close .button {justify-self:start}
+@media(max-width:680px) {
+  .atlas-close .shell {grid-template-columns:1fr}
+}
+
+.workflow-page [id] {scroll-margin-top:1.2rem}
+@media(max-width:760px){
+ .atlas-mast,.project-scene {grid-template-columns:minmax(0,1fr)}
+ .atlas-mast {gap:.65rem}
+ .atlas-mast p {justify-self:start}
+ .project-tabs {grid-template-columns:1fr 1fr}
+ .project-tabs a {min-height:2.8rem;font-size:.96rem}
+ .project-tabs a:nth-child(3) {border-left:0}
+ .project-tabs a:nth-child(n+3) {border-top:1px solid var(--line)}
+ .scene-title {padding:1.25rem}
+ .scene-title h3 {font-size:1.9rem}
+ .scene-title p {font-size:1rem;margin-top:.45rem}
+ .evidence-desk {padding:1rem}
+ .project-outcome {grid-template-columns:1fr;gap:.55rem;padding:1rem 1.2rem}
+}
+@media(prefers-reduced-motion:no-preference){.project-scene[role=tabpanel]:not([hidden]) .evidence-sheet{animation:sheet-in .22s ease-out}@keyframes sheet-in{from{transform:translateY(4px)}to{transform:translateY(0)}}}
